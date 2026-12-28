@@ -5,7 +5,7 @@
 // Choice is remembered in the browser; a link with ?lang=vi opens in Vietnamese.
 
 const VI = {
-  "role": "Kỹ sư phần mềm nhúng",
+  "role": "Kỹ sư hệ thống nhúng <span class=\"nowrap\">full-stack</span>",
   "foot": "TP. Hồ Chí Minh, Việt Nam. Nhận làm việc từ xa.",
   "act.pdf": "Tải CV (PDF)",
   "act.email": "Email",
@@ -18,9 +18,9 @@ const VI = {
   "kpi4.t": "Phạm vi",
   "kpi4": "Phần cứng, firmware MCU, Linux nhúng, ứng dụng máy tính và điện thoại",
 
-  "lede": "Kỹ sư phần mềm nhúng với hơn 6 năm kinh nghiệm về phần mềm camera và ADAS cho ô tô, Linux nhúng và firmware thời gian thực, trong đó có phát triển theo ISO 26262 trên Renesas R-Car.",
+  "lede": "Tôi thiết kế và phát triển hệ thống nhúng hoàn chỉnh: kiến trúc hệ thống, firmware thời gian thực trên MCU, Linux nhúng và QNX, xử lý camera và thị giác máy, cùng các ứng dụng máy tính, điện thoại và web đi kèm. Hơn 6 năm kinh nghiệm trong ADAS ô tô (ISO 26262), IoT và điều khiển chuyển động.",
   "ov1": "Tại Ban Vien, tôi phát triển phần mềm camera ISP/IMP và ADAS cho nền tảng Renesas R-Car. Các dự án freelance gồm firmware IoT cho pin xe điện và pin mặt trời tại WE'EV, firmware điều khiển chuyển động và phần mềm máy tính cho đầu quay điều khiển từ xa của KFX Technology.",
-  "ov2": "Tôi làm việc trên mọi tầng của thiết bị, từ driver kernel và giao tiếp CAN đến giao diện người dùng, và bàn giao script build, test, tài liệu cùng với mã nguồn.",
+  "ov2": "Tôi tập trung vào toàn hệ thống: phân chia công việc giữa vi điều khiển và vi xử lý, cách chúng giao tiếp (CAN, CANopen, UART, MQTT), và cách sản phẩm đáp ứng thời gian thực, xử lý lỗi và cập nhật ngoài hiện trường. Tôi bàn giao script build, test và tài liệu cùng với mã nguồn.",
 
   "h.experience": "Kinh nghiệm",
   "bv.when": "11/2021 – nay",

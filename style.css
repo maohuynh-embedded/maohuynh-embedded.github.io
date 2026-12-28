@@ -38,6 +38,7 @@ a { color: var(--night-blue); text-underline-offset: 3px; }
 /* ---------- Hero ---------- */
 h1 { font-size: 52px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 8px; }
 .role { font-size: 20px; font-weight: 600; margin: 0; }
+.nowrap { white-space: nowrap; }
 .loc { color: var(--night-soft); margin: 0 0 24px; }
 .lede { font-size: 20px; line-height: 1.5; color: #cdd3da; margin: 0 0 32px; }
 .avatar { float: right; width: 128px; height: 128px; margin: 0 0 16px 24px; border-radius: 50%; object-fit: cover; }
