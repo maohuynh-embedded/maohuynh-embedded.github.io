@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maohuynh-embedded.github.io/sitemap.xml

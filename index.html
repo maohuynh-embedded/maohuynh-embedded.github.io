@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Security: only files from this site may load or run; no inline scripts, plugins, frames or form posts. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mao Huynh — Embedded Software Engineer</title>
+<meta name="description" content="Mao Huynh, embedded software engineer: automotive embedded Linux (Renesas R-Car ISP/IMP, QNX, ISO 26262), MCU and IoT firmware, CAN/CANopen motion control, real-time vision, KiCad hardware.">
+<meta property="og:title" content="Mao Huynh — Embedded Software Engineer">
+<meta property="og:description" content="Automotive embedded Linux, MCU and IoT firmware, real-time vision. 6+ years from bare board to shipped system.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://maohuynh-embedded.github.io/">
+<meta name="keywords" content="embedded software engineer, embedded Linux, Yocto, Renesas R-Car, ISP, IMP, ADAS, ISO 26262, ASIL D, QNX, FreeRTOS, CANopen, firmware, IoT, Rust, KiCad, Vietnam, remote">
+<link rel="canonical" href="https://maohuynh-embedded.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mao Huynh",
+  "jobTitle": "Embedded Software Engineer",
+  "url": "https://maohuynh-embedded.github.io/",
+  "sameAs": [
+    "https://www.linkedin.com/in/maohuynh-embedded/",
+    "https://github.com/maohuynh-embedded",
+    "https://www.facebook.com/mao.huynh0799"
+  ],
+  "worksFor": { "@type": "Organization", "name": "Ban Vien Corporation" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Ho Chi Minh City", "addressCountry": "VN" },
+  "knowsAbout": ["Embedded Linux", "Yocto", "Renesas R-Car", "Image Signal Processing", "ADAS", "ISO 26262", "QNX", "FreeRTOS", "CANopen", "IoT firmware", "Rust", "KiCad", "OpenCV", "GStreamer", "WebRTC", "Qt"]
+}
+</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="i18n.js" defer></script>
+<script src="diagrams.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<!--
+  HOW TO EDIT
+  - English text lives here. Vietnamese text lives in i18n.js under the same key (data-i18n="...").
+  - Change a sentence: change it here AND under the same key in i18n.js.
+  - Add a new block: copy an existing one, give it new keys, add those keys to i18n.js.
+  - Technology tags (<ul class="tags">) are not translated.
+  - Block diagrams are drawn by diagrams.js from the data at the top of that file.
+  - Email: set the address in the EMAIL line at the top of app.js and the button appears.
+  - PDFs: after changing text, rebuild cv-en.pdf and cv-vi.pdf with tools/make-pdf.js.
+-->
+
+<div class="page">
+
+<header class="top">
+  <nav aria-label="Sections">
+    <a href="#experience" data-i18n="h.experience">Experience</a>
+    <a href="#projects" data-i18n="h.projects">Projects</a>
+    <a href="#skills" data-i18n="h.specs">Skills</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-label="English">EN</button>
+      <button type="button" data-set-lang="vi" aria-label="Tiếng Việt">VI</button>
+    </div>
+    <button type="button" class="term-btn" id="term-open" aria-haspopup="dialog" aria-label="Terminal" title="Terminal">&gt;_</button>
+  </div>
+</header>
+
+<main class="main">
+
+  <section id="overview" class="hero">
+    <img class="avatar" src="img/avatar.jpg" alt="Mao Huynh" width="128" height="128">
+    <h1>Mao Huynh</h1>
+    <p class="role" data-i18n="role">Embedded Software Engineer</p>
+    <p class="loc" data-i18n="foot">Ho Chi Minh City, Vietnam. Available for remote work.</p>
+    <p class="lede" data-i18n="lede">
+      I build the whole device, not just one layer of it: firmware on the microcontroller,
+      Linux and camera pipelines on the processor, the bus between them, and the app the
+      customer actually touches.
+    </p>
+
+    <p class="print-only">mao-huynh.embedded@outlook.com, linkedin.com/in/maohuynh-embedded, github.com/maohuynh-embedded</p>
+    <!-- The chain I cover. Each project row below lights only the stops it involved. -->
+    <ol class="path chain">
+      <li class="on"><span data-i18n="st.sensor">Sensor</span><small data-i18n="ch.sensor">Camera and image pipeline</small></li>
+      <li class="on"><span>MCU</span><small data-i18n="ch.mcu">Real-time firmware</small></li>
+      <li class="on"><span>Linux / QNX</span><small data-i18n="ch.os">Drivers, BSP, ISO 26262</small></li>
+      <li class="on"><span data-i18n="st.app">App</span><small data-i18n="ch.app">Desktop, mobile, web</small></li>
+    </ol>
+
+    <div class="actions">
+    <a class="btn primary" id="pdf" href="cv-en.pdf" data-href-vi="cv-vi.pdf" download data-i18n="act.pdf">Download CV (PDF)</a>
+    <a class="btn" data-email href="#" hidden data-i18n="act.email">Email</a>
+    <a class="btn" rel="noopener me" href="https://www.linkedin.com/in/maohuynh-embedded/">LinkedIn</a>
+    <a class="btn" rel="noopener me" href="https://github.com/maohuynh-embedded">GitHub</a>
+    <a class="btn" rel="noopener me" href="https://www.facebook.com/mao.huynh0799">Facebook</a>
+  </div>
+  </section>
+
+  <section id="featured">
+    <h2 data-i18n="h.featured">Featured work</h2>
+    <div class="cards">
+      <a class="card c1" href="#p-rcar"><strong data-i18n="rc.title">Automotive camera ISP and ADAS on Renesas R-Car</strong><span class="stat"><b>ASIL D</b> <span data-i18n="ft.rcar">safety level</span></span></a>
+      <a class="card c3" href="#p-kfx"><strong data-i18n="kfx.title">KFX Aurora remote camera heads</strong><span class="stat"><b>3 OS</b> <span data-i18n="ft.kfx">desktop app</span></span></a>
+      <a class="card c2" href="#p-pi"><strong data-i18n="pi.title">Vision and remote-driving car</strong><span class="stat"><b>219</b> <span data-i18n="ft.pi">automated tests</span></span></a>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 data-i18n="h.experience">Experience</h2>
+
+
+    <article class="job">
+      <p class="when" data-i18n="bv.when">Nov 2021 – present</p>
+      <div>
+        <h3>Ban Vien Corporation</h3>
+        <p class="title"><span>Embedded Software Engineer</span>, <span data-i18n="bv.where">full-time, Ho Chi Minh City</span></p>
+        <ul class="tags"><li>Renesas R-Car</li><li>ISP / IMP</li><li>QNX</li><li>Embedded Linux</li><li>Kernel drivers</li><li>ISO 26262</li><li>C / C++</li></ul>
+        <p class="hook" data-i18n="bv.hook">Camera and ADAS software for the Renesas R-Car automotive platform, under ISO 26262.</p>
+        <ul>
+          <li data-i18n="bv.1">Developed software for the R-Car image modules, ISP (image signal processor) and IMP (image processing accelerator): CMOS RAW capture to processed frames with low latency.</li>
+          <li data-i18n="bv.2">Worked on a multi-OS platform, QNX and embedded Linux side by side, including kernel drivers and custom Yocto images.</li>
+          <li data-i18n="bv.3">Contributed to ADAS development following ISO 26262; integrated safety modules up to ASIL D.</li>
+          <li data-i18n="bv.4">Worked through the full automotive process: requirements, design, implementation, unit and integration testing.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <p class="when" data-i18n="we.when">Oct 2024 – Nov 2025</p>
+      <div>
+        <h3><a class="co" href="https://www.weevglobal.com/">WE'EV (WEEV Global)</a></h3>
+        <p class="title"><span>Senior Embedded Engineer</span>, <span data-i18n="we.where">freelance, remote</span></p>
+        <ul class="tags"><li>IoT</li><li>MCU firmware</li><li>LTE</li><li>GPS</li><li>CAN</li><li>Modbus RTU</li><li>MQTT</li><li>OTA</li></ul>
+        <p class="hook" data-i18n="we.hook">Connected firmware that turns EV and solar batteries into live, analysable data, for a renewable-energy company in Singapore and Vietnam.</p>
+        <ul>
+          <li data-i18n="we.1">Designed IoT firmware for battery analytics: data acquisition, on-device anomaly detection and cloud communication.</li>
+          <li data-i18n="we.2">Integrated GPS, LTE, CAN, sensors and Modbus RTU on one device.</li>
+          <li data-i18n="we.3">Built firmware-over-the-air (OTA) updates so devices in the field can be fixed without a site visit.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <p class="when" data-i18n="kfx.when">Mar 2020 – Mar 2021</p>
+      <div>
+        <h3><a class="co" href="https://www.kfxtechnology.com/">KFX Technology</a></h3>
+        <p class="title"><span>Embedded Software Engineer</span>, <span data-i18n="kfx.where">freelance, remote for Brooklyn, New York, USA</span></p>
+        <ul class="tags"><li>FreeRTOS</li><li>CANopen</li><li>Kinetis KV5x</li><li>STM32L4</li><li>Xsens IMU</li><li>Qt/QML</li><li>C / C++</li></ul>
+        <p class="hook" data-i18n="kfx.hook">KFX Aurora remote camera heads for film, TV and live events: steady, repeatable camera moves.</p>
+        <ul>
+              <li data-i18n="kfx.1"><b>Backpan compensation firmware</b> on NXP Kinetis KV5x with FreeRTOS: reads an Xsens MTi IMU and cancels crane-arm motion on the pan axis; CANopen node with bootloader for field updates.</li>
+              <li data-i18n="kfx.2"><b>Control box firmware</b> (the operator console) on STM32L4: LCD, rotary controls for timecode and frame rate, USB, SD-card storage, CANopen.</li>
+              <li data-i18n="kfx.3"><b>Aurora desktop app</b> (C++, Qt/QML): record and playback, keyframes, axis calibration, sun/moon tracking, firmware upgrade, installers for macOS, Windows and Linux.</li>
+              <li data-i18n="kfx.4">Optimised real-time performance, reduced control latency and improved signal stability; led device bring-up and debugging.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2 data-i18n="h.projects">Projects</h2>
+    <p class="note" data-i18n="pr.intro">Client work and projects from my own lab. Open a row for the story, the numbers and a block diagram.</p>
+    <div class="rows">
+      <details class="row" id="p-rcar">
+        <summary><h3 data-i18n="rc.title">Automotive camera ISP and ADAS on Renesas R-Car</h3><span class="kind">Ban Vien Corporation</span></summary>
+        <div class="row-body">
+        <ol class="path"><li class="on" data-i18n="st.sensor">Sensor</li><li>MCU</li><li class="on">Linux / QNX</li><li data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="bv.hook">Camera and ADAS software for the Renesas R-Car automotive platform, under ISO 26262.</p>
+        <figure class="fig" tabindex="0">
+          <div class="diagram" data-diagram="rcar"></div>
+          <figcaption data-i18n="fig.rcar">Camera path on the SoC (simplified)</figcaption>
+        </figure>
+        <ul class="metrics">
+          <li><b>ASIL D</b><span data-i18n="bv.m1">highest automotive safety level integrated</span></li>
+          <li><b>QNX + Linux</b><span data-i18n="bv.m2">multi-OS platform on one SoC</span></li>
+        </ul>
+        <ul class="tags"><li>R-Car</li><li>ISP / IMP</li><li>QNX</li><li>Linux drivers</li><li>ISO 26262</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-weev">
+        <summary><h3 data-i18n="we.title">Battery analytics IoT gateway</h3><span class="kind">WE'EV (WEEV Global)</span></summary>
+        <div class="row-body">
+        <ol class="path"><li class="on" data-i18n="st.sensor">Sensor</li><li class="on">MCU</li><li>Linux / QNX</li><li data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="we.hook">Connected firmware that turns EV and solar batteries into live, analysable data, for a renewable-energy company in Singapore and Vietnam.</p>
+        <figure class="fig" tabindex="0">
+          <div class="diagram" data-diagram="weev"></div>
+          <figcaption data-i18n="fig.weev">Battery to cloud, with updates over the air</figcaption>
+        </figure>
+        <ul class="tags"><li>MCU</li><li>CAN</li><li>Modbus RTU</li><li>LTE</li><li>GPS</li><li>MQTT</li><li>OTA</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-kfx">
+        <summary><h3 data-i18n="kfx.title">KFX Aurora remote camera heads</h3><span class="kind">KFX Technology, New York</span></summary>
+        <div class="row-body">
+        <ol class="path"><li class="on" data-i18n="st.sensor">Sensor</li><li class="on">MCU</li><li>Linux / QNX</li><li class="on" data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="kfx.hook">KFX Aurora remote camera heads for film, TV and live events: steady, repeatable camera moves.</p>
+        <figure class="fig" tabindex="0">
+          <div class="diagram" data-diagram="kfx"></div>
+          <figcaption data-i18n="fig.kfx">Two boards on CANopen and the desktop app</figcaption>
+        </figure>
+        <ul class="metrics">
+          <li><b>3 + 1</b><span data-i18n="kfx.m1">boards and PC app on one CANopen network</span></li>
+          <li><b>3 OS</b><span data-i18n="kfx.m2">macOS, Windows and Linux installers</span></li>
+          <li><b>v2.x</b><span data-i18n="kfx.m3">desktop app release</span></li>
+        </ul>
+        <ul class="tags"><li>Kinetis KV5x</li><li>STM32L4</li><li>CANopen</li><li>FreeRTOS</li><li>Xsens IMU</li><li>Qt/QML</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-pi">
+        <summary><h3 data-i18n="pi.title">Vision and remote-driving car</h3><span class="kind" data-i18n="kind.own">Personal project</span></summary>
+        <div class="row-body">
+        <ol class="path"><li class="on" data-i18n="st.sensor">Sensor</li><li class="on">MCU</li><li class="on">Linux / QNX</li><li class="on" data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="pi.hook">A complete product stack, from my own PCB to the phone app, built the way a product team would build it.</p>
+        <figure class="fig" tabindex="0">
+          <div class="diagram" data-diagram="pi5"></div>
+          <figcaption data-i18n="fig.pi5">System block diagram</figcaption>
+        </figure>
+        <ul class="metrics">
+          <li><b>219</b><span data-i18n="pi.m1">automated host tests, plus mutation testing</span></li>
+          <li><b>12 ms</b><span data-i18n="pi.m2">camera frame to command, typical, on the Pi 5</span></li>
+          <li><b>15 fps</b><span data-i18n="pi.m3">real camera at 4.6% of one CPU core</span></li>
+        </ul>
+        <ul>
+          <li data-i18n="pi.1"><b>Custom Yocto 6.0 Linux</b> with my own layers; the board boots over the network (TFTP + NFS), so a new build runs on the hardware in minutes with no SD-card flashing.</li>
+          <li data-i18n="pi.2"><b>Two CSI cameras</b> (OV5647, IMX219) through libcamera; Rust apps for live view, person/vehicle detection with YOLOX, forward-collision warning and lane keeping.</li>
+          <li data-i18n="pi.6"><b>Carrier PCB in KiCad</b>, three revisions: joins the Pi 5, a XIAO RP2040, ToF sensor, Hall sensor, ESC, servo and an E-stop, with a hardware gate on the throttle.</li>
+          <li data-i18n="pi.4"><b>Safety MCU</b>: RP2040 firmware in Rust (no_std) owns the watchdog, failsafe and motor PWM, so a Linux crash cannot leave the motors running. A Flutter phone app drives the car over the Pi's Wi-Fi.</li>
+          <li data-i18n="pi.7"><b>Safety case</b> written along ISO 26262 / ISO 21448 lines: item definition, HARA, safety goals, SOTIF triggering conditions, traced to requirements and tests.</li>
+          <li data-i18n="pi.5"><b>AI-assisted development</b>: I designed the whole system (architecture, hardware, safety split, specs and tests) and directed AI coding agents (Claude, Codex) to write the code, reviewing every change against the specs and tests.</li>
+        </ul>
+        <p class="fine" data-i18n="pi.result">Lane keeping and collision warning are proven in simulation; motors have not been driven yet. R&amp;D platform, not a certified safety product.</p>
+        <ul class="tags"><li>RPi 5</li><li>Yocto</li><li>Rust</li><li>RP2040</li><li>VL53L0X</li><li>KiCad</li><li>OpenCV</li><li>YOLOX</li><li>Flutter</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-anc">
+        <summary><h3 data-i18n="anc.title">Active noise cancellation on one microcontroller</h3><span class="kind" data-i18n="kind.own">Personal project</span></summary>
+        <div class="row-body">
+        <ol class="path"><li class="on" data-i18n="st.sensor">Sensor</li><li class="on">MCU</li><li>Linux / QNX</li><li data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="anc.hook">Real-time adaptive audio on a Cortex-M33, without a separate DSP chip.</p>
+        <figure class="fig" tabindex="0">
+          <div class="diagram" data-diagram="anc"></div>
+          <figcaption data-i18n="fig.anc">Audio path through the MCU</figcaption>
+        </figure>
+        <ul class="metrics">
+          <li><b>128</b><span data-i18n="anc.m1">adaptive filter taps</span></li>
+          <li><b>150 MHz</b><span data-i18n="anc.m2">single Cortex-M33, no DSP chip</span></li>
+        </ul>
+        <ul>
+          <li data-i18n="anc.1">FXLMS adaptive filter (128 taps) with secondary-path estimation on NXP MCX N947 at 150 MHz.</li>
+          <li data-i18n="anc.2">FIR maths offloaded to the PowerQuad accelerator; audio in and out through SAI + EDMA with no CPU copies.</li>
+          <li data-i18n="anc.3">FreeRTOS task design, CMake build on MCUXpresso SDK, unit tests for the algorithm.</li>
+        </ul>
+        <ul class="tags"><li>MCX N947</li><li>FXLMS</li><li>PowerQuad</li><li>SAI / EDMA</li><li>FreeRTOS</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-tel">
+        <summary><h3 data-i18n="tel.title">Vehicle telematics with live video in the browser</h3><span class="kind" data-i18n="kind.own">Personal project</span></summary>
+        <div class="row-body">
+        <ol class="path"><li class="on" data-i18n="st.sensor">Sensor</li><li>MCU</li><li class="on">Linux / QNX</li><li class="on" data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="tel.hook">GPS, vehicle data and camera video from a Raspberry Pi 4, viewable from anywhere.</p>
+        <figure class="fig" tabindex="0">
+          <div class="diagram" data-diagram="tel"></div>
+          <figcaption data-i18n="fig.tel">Device to browser</figcaption>
+        </figure>
+        <ul>
+          <li data-i18n="tel.1">C++ device app cross-compiled with the Yocto SDK: GPS and vehicle telemetry, battery-aware power management, HTTP upload.</li>
+          <li data-i18n="tel.2">Backend: Flask REST API and Janus WebRTC gateway behind Nginx with TLS, all in Docker.</li>
+          <li data-i18n="tel.3">Web UI with low-latency video and live telemetry; whole system deploys with one script.</li>
+        </ul>
+        <ul class="tags"><li>RPi 4</li><li>C++</li><li>WebRTC</li><li>Janus</li><li>Docker</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-hub">
+        <summary><h3 data-i18n="hub.title">Multi-agent AI workflow for my lab</h3><span class="kind" data-i18n="kind.own">Personal project</span></summary>
+        <div class="row-body">
+        <ol class="path"><li data-i18n="st.sensor">Sensor</li><li>MCU</li><li>Linux / QNX</li><li class="on" data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="hub.1">Small MCP server that lets Claude and Codex on my PC and on the lab machine share one message board and chat history, with secrets redacted. Work is routed by rule: design to Claude, coding to Codex, review to ChatGPT, search to Gemini.</p>
+        <ul class="tags"><li>MCP</li><li>Python</li><li>SQLite</li><li>SSH</li></ul>
+        </div>
+      </details>
+      <details class="row" id="p-bot">
+        <summary><h3 data-i18n="bot.title">Market signal bot</h3><span class="kind" data-i18n="kind.side">Side project</span></summary>
+        <div class="row-body">
+        <ol class="path"><li data-i18n="st.sensor">Sensor</li><li>MCU</li><li>Linux / QNX</li><li class="on" data-i18n="st.app">App</li></ol>
+        <p class="desc" data-i18n="bot.1">Python service that scores crypto futures markets across eight timeframes and sends graded trade signals to Telegram. Backtesting, calibration tools, pytest suite, Docker deployment. Signals only, no automatic orders.</p>
+        <ul class="tags"><li>Python</li><li>Docker</li><li>pytest</li><li>Telegram API</li></ul>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 data-i18n="h.specs">Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3 data-i18n="sk.os">OS and kernel</h3>
+        <p>Embedded Linux, Yocto (R-Car, Raspberry Pi), QNX, FreeRTOS, <span data-i18n="sk.os.v">kernel drivers, BSP and board bring-up</span></p>
+        <p class="at" data-i18n="sk.os.at">Used at Ban Vien, KFX, vision car</p>
+      </div>
+      <div class="skill">
+        <h3 data-i18n="sk.auto">Automotive and safety</h3>
+        <p data-i18n="sk.auto.v">ISO 26262 up to ASIL D, ADAS integration, HARA and safety goals, SOTIF (ISO 21448)</p>
+        <p class="at" data-i18n="sk.auto.at">Used at Ban Vien, vision car</p>
+      </div>
+      <div class="skill">
+        <h3 data-i18n="sk.vis">Vision and streaming</h3>
+        <p>R-Car ISP/IMP, CMOS RAW, libcamera, <span data-i18n="sk.vis.v">OpenCV calibration</span>, YOLOX, GStreamer, WebRTC, UDP/RTP</p>
+        <p class="at" data-i18n="sk.vis.at">Used at Ban Vien, vision car, RPi 4</p>
+      </div>
+      <div class="skill">
+        <h3 data-i18n="sk.mcu">MCU and protocols</h3>
+        <p>ESP32, NXP Kinetis/MCX, Nordic, STM32, RP2040. CAN, CANopen, Modbus RTU, UART, I²C, SAI/I²S, MQTT, OTA</p>
+        <p class="at" data-i18n="sk.mcu.at">Used at WE'EV, KFX, ANC, vision car</p>
+      </div>
+      <div class="skill">
+        <h3 data-i18n="sk.lang">Languages</h3>
+        <p>C, C++, Rust (<span data-i18n="sk.lang.v">including no_std firmware</span>), Python, QML, Dart</p>
+      </div>
+      <div class="skill">
+        <h3 data-i18n="sk.tools">Hardware and tools</h3>
+        <p>KiCad, J-Link, MCUXpresso, STM32CubeMX, Keil MDK, CMake, Docker, Git, GitHub CI, <span data-i18n="sk.tools.v">AI coding agents</span> (Claude, Codex)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 data-i18n="h.about">About me</h2>
+    <p data-i18n="ov1">
+      Embedded software engineer focused on embedded Linux, firmware, real-time vision and
+      automotive-grade systems. Today I build camera ISP/IMP and ADAS software for the Renesas
+      R-Car platform under ISO 26262; before that I shipped IoT firmware for EV and solar
+      batteries, and motion-control firmware for a US film-equipment company.
+    </p>
+    <p data-i18n="ov2">
+      What clients get: one engineer who can follow a problem from the user's screen down to a
+      CAN frame, a kernel driver or a RAW camera buffer, and who leaves behind build scripts,
+      tests and documentation so the next person can carry on.
+    </p>
+    <dl class="facts">
+    <div><dt data-i18n="kpi1.t">Experience</dt><dd data-i18n="kpi1">6+ years in embedded</dd></div>
+    <div><dt data-i18n="kpi2.t">Domain</dt><dd data-i18n="kpi2">Automotive ADAS, ISO 26262</dd></div>
+    <div><dt data-i18n="kpi3.t">Worked for</dt><dd data-i18n="kpi3">3 companies in the US and Vietnam</dd></div>
+    <div><dt data-i18n="kpi4.t">Range</dt><dd data-i18n="kpi4">Hardware, MCU firmware, embedded Linux, desktop and mobile apps</dd></div>
+  </dl>
+  </section>
+
+  <section id="work">
+    <h2 data-i18n="h.work">How I work</h2>
+    <ol class="steps">
+      <li data-i18n="w.1"><b>Agree on what "done" means.</b> A short written spec and acceptance tests before code.</li>
+      <li data-i18n="w.2"><b>Get hardware running early.</b> First boot, first CAN frame, first camera frame in the first days, so surprises show up early.</li>
+      <li data-i18n="w.3"><b>Make it repeatable.</b> One-command build and deploy, automated tests, versioned releases.</li>
+      <li data-i18n="w.4"><b>Hand over cleanly.</b> Manuals, architecture notes and the reasons behind decisions, in the repository.</li>
+    </ol>
+  </section>
+
+  <section id="contact" class="closing">
+    <h2 data-i18n="h.contact">Work with me</h2>
+    <p data-i18n="ct.1">Have a board that needs firmware, a Linux image, a camera pipeline, or an app to control it? Send me an email or a message on LinkedIn.</p>
+    <div class="actions">
+      <a class="btn primary" data-email href="#" hidden data-i18n="ct.mail">Email me</a>
+      <a class="btn" rel="noopener me" href="https://www.linkedin.com/in/maohuynh-embedded/" data-i18n="ct.li">Message me on LinkedIn</a>
+    </div>
+  </section>
+
+  <footer class="foot">© 2026 Mao Huynh</footer>
+</main>
+
+</div>
+
+<!-- Picture viewer: opens when a figure is clicked -->
+<dialog id="zoom" class="zoom" aria-label="Picture">
+  <button type="button" class="zoom-close" data-close data-i18n="zoom.close">Close</button>
+  <div class="zoom-body"></div>
+</dialog>
+
+<!-- Terminal mode -->
+<dialog id="term" class="term" aria-label="Terminal">
+  <div class="term-bar">
+    <span>mao@profile: ~</span>
+    <button type="button" data-close aria-label="Close terminal">×</button>
+  </div>
+  <div class="term-out" id="term-out" aria-live="polite"></div>
+  <form class="term-line" id="term-form" autocomplete="off">
+    <label for="term-in">mao@profile:~$</label>
+    <input id="term-in" spellcheck="false" autocapitalize="off" aria-label="Command">
+  </form>
+</dialog>
+
+</body>
+</html>
