@@ -18,9 +18,9 @@ const VI = {
   "kpi4.t": "Phạm vi",
   "kpi4": "Phần cứng, firmware MCU, Linux nhúng, ứng dụng máy tính và điện thoại",
 
-  "lede": "Tôi làm trọn cả thiết bị, không chỉ một lớp: firmware trên vi điều khiển, Linux và pipeline camera trên vi xử lý, đường bus nối giữa chúng, và ứng dụng mà khách hàng trực tiếp dùng.",
-  "ov1": "Kỹ sư phần mềm nhúng, chuyên về Linux nhúng, firmware, xử lý ảnh thời gian thực và hệ thống đạt chuẩn ô tô. Hiện tôi phát triển phần mềm camera ISP/IMP và ADAS cho nền tảng Renesas R-Car theo ISO 26262; trước đó tôi làm firmware IoT cho pin xe điện và pin mặt trời, và firmware điều khiển chuyển động cho một công ty thiết bị quay phim ở Mỹ.",
-  "ov2": "Khách hàng nhận được: một kỹ sư lần theo được lỗi từ màn hình người dùng xuống tới từng khung CAN, driver kernel hay buffer ảnh RAW, và để lại script build, test và tài liệu để người sau làm tiếp được.",
+  "lede": "Kỹ sư phần mềm nhúng với hơn 6 năm kinh nghiệm về phần mềm camera và ADAS cho ô tô, Linux nhúng và firmware thời gian thực, trong đó có phát triển theo ISO 26262 trên Renesas R-Car.",
+  "ov1": "Tại Ban Vien, tôi phát triển phần mềm camera ISP/IMP và ADAS cho nền tảng Renesas R-Car. Các dự án freelance gồm firmware IoT cho pin xe điện và pin mặt trời tại WE'EV, firmware điều khiển chuyển động và phần mềm máy tính cho đầu quay điều khiển từ xa của KFX Technology.",
+  "ov2": "Tôi làm việc trên mọi tầng của thiết bị, từ driver kernel và giao tiếp CAN đến giao diện người dùng, và bàn giao script build, test, tài liệu cùng với mã nguồn.",
 
   "h.experience": "Kinh nghiệm",
   "bv.when": "11/2021 – nay",
